@@ -30,7 +30,7 @@
       "company": "Palo Alto Networks",
       "position": "Staff Professional Services Consultant, AI Security (Prisma AIRS)",
       "location": "Santa Clara, CA",
-      "startDate": "May 2026",
+      "startDate": "2026",
       "endDate": "Present",
       "highlights": [
         "Implement AI gateways to integrate security controls into AI application traffic flows.",
@@ -42,8 +42,8 @@
       "company": "Palo Alto Networks",
       "position": "Sr II Network Security Engineer (Prisma Access, SSE)",
       "location": "Santa Clara, CA (Embedded at Fortune 500 Clients)",
-      "startDate": "Dec 2020",
-      "endDate": "February 2026",
+      "startDate": "2020",
+      "endDate": "2026",
       "highlights": [
         "Subject matter expert and embedded senior technical engineer leading global Prisma Access deployments for Fortune 500 organizations: 100,000+ users across 34+ regions worldwide, acting as single technical bridge between customer leadership, PANW engineering, TAC, and partner teams",
         "Developed Python automation tools using PAN-OS SDK and Strata Cloud Manager API that reduced DNS configuration management from 25-35 hours to under 1 minute across 18 global regions, eliminating 2,700+ manual entries with 100% accuracy",
@@ -60,8 +60,8 @@
       "company": "Palo Alto Networks",
       "position": "Sr. Network Security (Prisma Access, SSE)",
       "location": "Santa Clara, CA",
-      "startDate": "Aug 2019",
-      "endDate": "Dec 2020",
+      "startDate": "2019",
+      "endDate": "2020",
       "highlights": [
         "Guided 20 enterprise clients through Prisma Access architecture, AWS and Azure security assessments, and SASE deployments.",
         "Led migration of 10,000+ L4/L7 proxy rules to Palo Alto NGFW explicit proxy and security policies, reducing policy conflicts by 60% and boosting network performance by 20%",
@@ -73,8 +73,8 @@
       "company": "Palo Alto Networks",
       "position": "Technical Support Engineer (Prisma Access, SSE)",
       "location": "Santa Clara, CA",
-      "startDate": "Jul 2017",
-      "endDate": "Aug 2019",
+      "startDate": "2017",
+      "endDate": "2019",
       "highlights": [
         "Provided customer-facing technical support for cloud-based NGFW firewalls, Panorama, and early Prisma Access platform, troubleshooting routing, VPN, and security issues across enterprise deployments",
         "Hardened authentication implementations with SAML, SSO, and MFA integrations (Okta, Azure AD) for enterprise customers on AWS, Azure, and GCP cloud platforms",
