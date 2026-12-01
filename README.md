@@ -30,7 +30,7 @@ Open `index.html` in a browser. That's it.
 
 ## Deployment
 
-Automatic via GitHub Actions on push to `main`. No build step needed.
+Automatic via GitHub Actions on push to `main`. CI checks the Experience timeline in `index.html` against `resume.json` and rebuilds both resume PDFs from `resume.json` before deploying. See `AGENTS.md` for the editing workflow.
 
 ## Related
 
